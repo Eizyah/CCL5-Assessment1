@@ -1,0 +1,900 @@
+@import url('https://fonts.googleapis.com/css2?family=Protest+Guerrilla&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap');
+
+body {
+    font-family: "Josefin Sans", sans-serif;
+    font-size: 16px;
+    background-color: #e9e9e9;
+    margin: 0;
+    
+  }
+
+/* DESKTOP LAYOUT */
+  
+@media screen and (min-width: 1024px) {
+  
+
+  body {
+    font-family: "Josefin Sans", sans-serif;
+    font-size: 16px;
+    background-color: #e9e9e9;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+    
+  }
+
+  /* Container */
+
+  .container {  
+    margin: 0 auto;
+  }
+
+  .container a {
+    color: black;
+    padding: 30px;
+    text-decoration: none;
+    font-weight: 600;
+  }
+
+  .container a:hover {
+      color: black;
+      background-color: #dddddd;
+      padding: 30px;
+      
+    }
+  
+  /*Fixes the logo to the middle*/
+
+  .logo {
+  
+    display: flex;
+    height: 200px;
+    padding-bottom: 50px;
+    justify-content: center;
+
+  }
+
+  .logo img {
+    width: 200px;
+    height: auto;
+}
+
+    
+  .nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  }
+  
+  /* Caps the width to 1200 */
+
+  .page {
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 1200px;
+  padding: 0px;
+  padding-top: 50px;
+  border: 2px solid black;
+  }
+
+
+  .heading1  {
+  margin: 0px auto;
+  margin-bottom: 0px;
+  width: 1200px;
+  padding: 0px;
+  padding-top: 50px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+    
+    
+  }
+
+  .headline {
+  font-family: "Protest Guerrilla", sans-serif;
+    font-size: 60px;
+    margin-bottom: -20px;
+    padding-left: 50px;
+    padding-right: 50px;
+    line-height: 1.2;
+    align-self: flex-start;
+
+  }
+
+  .content {
+  font-family: "Josefin Sans", sans-serif;
+  margin-right: 230px;
+  font-size: 20px;
+  padding-bottom: 50px;
+  padding-left: 50px;
+  padding-right: 50px;
+  line-height: 1.6;
+    
+    
+  }
+
+  .content1 {
+    
+  font-family: "Josefin Sans", sans-serif;
+    font-size: 16px;
+    padding-bottom: 50px;
+    padding-left: 50px;
+    padding-right: 50px;
+    line-height: 1.6;
+  }
+
+  .column{
+
+    column-count: 3;
+    column-gap: 50px;
+    padding-bottom: 50px;
+  }
+
+  /* Arranges the images */
+
+  .album {
+
+  display: grid;
+  justify-content: center;
+  font-size: 0;
+  grid-template-areas: 
+      "featured cover1 cover2"
+      "featured cover3 cover4";
+  gap: 0;
+  border: 2px solid black;
+    
+  }
+
+  .featured { 
+  grid-area: featured;
+  border: 1px solid black;
+  }
+
+
+  .cover1 {
+  grid-area: cover1;
+  border: 1px solid black;
+  }
+
+
+  .cover2 {
+  grid-area: cover2;
+  border: 1px solid black;
+  }
+
+
+  .cover3 {
+  grid-area: cover3;
+  border: 1px solid black;
+  }
+
+
+  .cover4 {
+  grid-area: cover4;
+  border: 1px solid black;
+  }
+
+
+
+  #photo1 {
+
+  max-inline-size: 598px;
+  margin: 0;
+
+  }
+
+  #photo2 {
+
+  max-inline-size: 298px;
+  margin: 0;
+
+  }
+
+  .authorpage {
+
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-items: center;
+  padding-bottom: 50px;
+  margin-left: 50px;
+  gap: 50px;
+  margin-right: 50px;
+
+}
+
+  
+  .author {
+
+  display: flex;
+  flex-direction: column;
+  justify-items: center;
+  align-items: center;
+
+  }
+
+  
+  .profile {
+
+  order: 3;
+  display: flex;
+  margin-right: 50px;
+  padding-right: 50px;
+  padding-top: 50px;
+
+  }
+
+  
+  #profilepic {
+
+  border-radius: 100%;
+  max-inline-size: 200px;
+  margin-right: 50px;
+  width: 200px;
+  height: auto;
+
+  }
+
+ 
+  .headline2 {
+
+  font-family: "Protest Guerrilla", sans-serif;
+  display: flex;
+  justify-items: center;
+  text-align: center;
+  font-size: 60px;
+  padding-top: 50px;
+  align-content: center;
+  padding-left: 0px;
+  padding-right: 0px;
+  line-height: 1.3;
+
+  }
+
+  
+
+  .authorcontent {
+
+  font-family: "Josefin Sans", sans-serif;
+  font-size: 18px;
+  margin-right: 50px;
+  margin-left: 50px;
+  line-height: 1.4;
+  margin-top: -50px;
+  
+
+
+  }
+
+
+
+  .footer {
+
+  width: 1100px;
+  border: 2px solid black ;
+  align-items: center;
+  text-align: center;
+  justify-content: center;
+  display: flex;
+  font-size: 16px;
+  padding: 50px;
+  
+  }
+
+
+}
+
+  
+/* TABLET LAYOUT */
+
+  
+@media screen and (min-width: 720px) and (max-width: 1024px) {
+
+    body{
+    background-color: #e9e9e9;
+    font-family: "Josefin Sans", sans-serif;
+    }
+
+    .container {
+    background-color: #e9e9e9;
+        
+    
+    }
+
+    .container a {
+    color: black;
+    padding: 30px;
+    text-decoration: none;
+    font-weight: 600;
+   
+    
+    }
+
+    .container a:hover {
+    color: black;
+    background-color: #dddddd;
+    padding: 30px;
+    
+    }
+
+    .logo {
+    width: 80px;
+    height: 100px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    
+
+}
+    .nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    }
+    
+    /* Caps the page width to 800px */
+
+    .page{
+    margin: 0px auto;
+    background-color: white;
+    margin-bottom: 0px;
+    width: 800px;
+    padding-top: 30px;
+    border: 2px solid black;
+    }
+
+
+    .heading1  {
+    margin: 0px auto;
+    background-color: white;
+    margin-bottom: 0px;
+    width: 800px;
+    padding-top: 30px;
+    
+    
+    
+    }
+
+    .headline {
+    font-family: "Protest Guerrilla", sans-serif;
+    text-align: center;
+    font-size: 3.5rem;
+    font-weight: 500;
+
+    }
+
+    .content {
+    margin-left: 30px;
+    margin-right: 30px;
+    font-size: clamp(1.4rem, 1.5vw, 3rem);
+    text-align: left;
+    line-height: 1.4;
+    
+    
+    }
+
+    .content1 {
+    
+    margin-left: 30px;
+    margin-right: 14px;
+    font-size: clamp(1.4rem, 1.5vw, 3rem);
+    text-align: left;
+    line-height: 1.4;
+    }
+
+    
+
+    .album {
+    display: grid;
+    justify-content: center;
+    grid-template-areas: 
+        "cover1 cover2"
+        "cover3 cover4";
+    gap: 0;
+    padding-bottom: 30px;   
+    
+    
+  }
+  
+  
+  .featured { 
+    grid-area: featured;
+  }
+  
+  .cover1 {
+    grid-area: cover1;
+  }
+  
+  .cover2 {
+    grid-area: cover2;
+  }
+  
+  .cover3 {
+    grid-area: cover3;
+  }
+  
+  .cover4 {
+    grid-area: cover4;
+  }
+  
+  
+  #photo1 {
+    max-inline-size: 500px;
+    margin: 0;
+    display: none;
+  }
+  
+
+  #photo2 {
+    max-inline-size: 398px;
+    margin-top: -4px;
+    border: 1px solid black;
+    
+  }
+
+  .authorpage {
+    background-color: white;
+    width: 740px;
+    margin: 0 auto;
+    margin-top: -35px;
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    justify-items: center;
+    padding: 30px;
+    gap: 30px;
+    
+  }
+  
+  .author {
+    display: flex;
+    flex-direction: column;
+    justify-items: center;
+    align-items: flex-start;
+  }
+  
+  
+  .profile {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  
+  #profilepic {
+    border-radius: 100%;
+    max-inline-size: 200px;
+  }
+
+  .headline2 {
+    font-family: "Protest Guerrilla", sans-serif;
+    display: flex;
+    justify-items: center;
+    text-align: center;
+    padding-bottom: 30px;
+    font-size: 3.5rem;
+    align-content: center;
+    margin-left: 30px;
+    line-height: 1.3;
+  }
+
+  .authorcontent {
+    margin-right: 30px;
+    padding-right: 30px;
+    font-family: "Josefin Sans", sans-serif;
+    font-size: clamp(1.4rem, 1.5vw, 3rem);
+    line-height: 1.4;
+    color: #222;
+    max-width: 800px;
+  }
+
+  .footer {
+    padding-top: 30px;
+    padding-bottom: 30px;
+    background-color: white;
+    margin: 0 auto;
+    border: 1px solid black ;
+    align-items: center;
+    text-align: center;
+    font-size: clamp(1.4rem, 1.5vw, 3rem);
+    width: 800px;
+  }
+
+
+
+}
+
+/*LARGE MOBILE LAYOUT*/
+
+@media screen and (min-width: 540px) and (max-width: 720px) {
+
+    body{
+    background-color: white;
+    font-size: 16;
+    font-family: "Josefin Sans", sans-serif;
+        
+    }
+
+    .container {
+    background-color: #e9e9e9;
+    
+    }
+
+    .container a {
+    color: black;
+    padding: 20px;
+    text-decoration: none;
+    font-weight: 600;
+   
+    
+    }
+
+    .container a:hover {
+    color: black;
+    background-color: #dddddd;
+    padding: 20px;
+    
+    }
+
+    .logo {
+    width: 80px;
+    height: 100px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    
+
+}
+    .nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    }
+
+    .heading1  {
+    margin: 0px auto;
+    
+    
+    
+    }
+
+    .headline {
+    font-family: "Protest Guerrilla", sans-serif;
+    text-align: center;
+    font-size: 3rem;
+    font-weight: 500;
+
+    }
+
+
+    .content {
+    margin-right: 0px;
+    font-size: 16px;
+    padding-bottom: 20px;
+    padding-left: 20px;
+    padding-right: 20px;
+    line-height: 1.6;
+    
+    
+    }
+
+    .content1 {
+    
+    font-size: 16px;
+    padding-bottom: 20px;
+    padding-left: 20px;
+    padding-right: 20px;
+    line-height: 1.6;
+    }
+
+    .album {
+    display: grid;
+    justify-content: center;
+    grid-template-areas: 
+        "cover1"
+        "cover2"
+        "cover3" 
+        "cover4";
+    gap: 0;
+    padding-bottom: 12px;   
+    }
+    
+    .featured { 
+        grid-area: featured;
+    }
+    
+    .cover1 {
+        grid-area: cover1;
+        border: 1px solid black;
+    }
+    
+    .cover2 {
+        grid-area: cover2;
+        border: 1px solid black;
+    }
+    
+    .cover3 {
+        grid-area: cover3;
+        border: 1px solid black;
+    }
+    
+    .cover4 {
+        grid-area: cover4;
+        border: 1px solid black;
+    }
+    
+    
+    #photo1 {
+        display: none;
+    }
+    
+    
+    #photo2 {
+        max-inline-size: 35rem;
+    }
+
+    .authorpage {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-items: center;
+    padding-bottom: 12px;
+    }
+    
+    .profile {
+        justify-items: center;
+        align-items: center;
+        order: 0;
+        display: flex;
+    }
+    
+    
+    #profilepic {
+        border-radius: 100%;
+        max-inline-size: 200px;
+    }
+
+    .authorinfo {
+        order: 1;
+        display: flex;
+        justify-items: center;
+        align-items: center;
+    }
+
+    .headline2 {
+    font-family: "Protest Guerrilla", sans-serif;
+    text-align: center;
+    font-size: 3rem;
+    font-weight: 500;
+    }
+
+    .authorcontent {
+    font-family: "Josefin Sans", sans-serif;
+    font-size: 16px;
+    margin-left: 11px;
+    margin-right: 11px;
+    line-height: 1.4;
+    }
+
+    .footer {
+    border: 2px solid black ;
+    align-items: center;
+    text-align: center;
+    font-size: 14px;
+  }
+    
+
+
+}
+
+
+/* SMALL MOBILE LAYOUT */
+
+@media screen and (max-width: 540px)  {
+    body{
+    background-color: white;
+    font-size: 12;
+    font-family: "Josefin Sans", sans-serif;;
+        
+    }
+
+    .container {
+    background-color: #e9e9e9;
+    
+}
+
+    .container a {
+    color: black;
+    padding: 12px;
+    text-decoration: none;
+    font-weight: 600;
+   
+    
+}
+
+    .container a:hover {
+    color: black;
+    background-color: #dddddd;
+    padding: 12px;
+    }
+
+    .logo {
+    width: 80px;
+    height: 100px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    
+
+}
+    .nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    }
+    
+
+    .heading1  {
+    margin: 0px auto;
+    
+    
+    
+    }
+
+    .headline {
+    font-family: "Protest Guerrilla", sans-serif;
+    text-align: center;
+    font-size: 3rem;
+    font-weight: 500;
+
+    
+    }
+
+    .subline {
+    font-family: "Protest Guerrilla", sans-serif;
+    display: flex;
+    justify-items: center;
+    text-align: center;
+    font-size: 3rem;
+    align-content: center;
+    line-height: 1.1;
+    margin-top: -40px;
+  }
+
+    .content {
+    margin-left: 11px;
+    margin-right: 5px;
+    font-size: clamp(1rem, 2.5vw, 1.5rem);
+    text-align: left;
+    line-height: 1.4;
+    
+    
+    }
+
+    .content1 {
+    
+    margin-left: 11px;
+    margin-right: 5px;
+    font-size: clamp(1rem, 2.5vw, 1.5rem);
+    text-align: left;
+    line-height: 1.4;
+    }
+
+    .album {
+    display: grid;
+    justify-content: center;
+    grid-template-areas: 
+        "cover1"
+        "cover2"
+        "cover3" 
+        "cover4";
+    gap: 0;
+    padding-bottom: 12px;   
+    }
+    
+    .featured { 
+        grid-area: featured;
+    }
+    
+    .cover1 {
+        grid-area: cover1;
+        border: 1px solid black;
+    }
+    
+    .cover2 {
+        grid-area: cover2;
+        border: 1px solid black;
+    }
+    
+    .cover3 {
+        grid-area: cover3;
+        border: 1px solid black;
+    }
+    
+    .cover4 {
+        grid-area: cover4;
+        border: 1px solid black;
+    }
+    
+    
+    #photo1 {
+        display: none;
+    }
+    
+    
+    #photo2 {
+        max-inline-size: 30rem;
+    }
+
+    .authorpage {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-items: center;
+    padding-bottom: 12px;
+    }
+    
+    .profile {
+        justify-items: center;
+        align-items: center;
+        order: 0;
+        display: flex;
+    }
+    
+    
+    #profilepic {
+        border-radius: 100%;
+        max-inline-size: 200px;
+    }
+
+    .authorinfo {
+        order: 1;
+        display: flex;
+        justify-items: center;
+        align-items: center;
+    }
+
+    .headline2 {
+    font-family: "Protest Guerrilla", sans-serif;
+    text-align: center;
+    font-size: 3rem;
+    font-weight: 500;
+    }
+
+    .authorcontent {
+    font-family: "Josefin Sans", sans-serif;
+    font-size: 16px;
+    margin-left: 11px;
+    margin-right: 11px;
+    line-height: 1.4;
+    }
+
+    .footer {
+    border: 2px solid black ;
+    align-items: center;
+    text-align: center;
+    font-size: 14px;
+  }
+
+}
+
+
